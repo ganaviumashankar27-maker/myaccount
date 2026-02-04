@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Analytics Practice Site</title>
+
+  
+</head>
+<body>
+
+<h1>Welcome to Anatytics Parctice Site</h1>
+<p>This site is used for google Analytics practice.</p>
+
+<button id="buyBtn"> buy now</button>
