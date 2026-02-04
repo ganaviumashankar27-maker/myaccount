@@ -7,7 +7,9 @@
 </head>
 <body>
 
-<h1>Welcome to Anatytics Parctice Site</h1>
+<h1>Welcome to Anatytics Practice Site</h1>
 <p>This site is used for google Analytics practice.</p>
 
-<button id="buyBtn"> buy now</button>
+<button id="buynow"> buy now</button>
+</body>
+</html>
